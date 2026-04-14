@@ -57,7 +57,7 @@ const Contact = () => {
               </div>
               <div>
                 <h4 className="font-semibold text-foreground mb-1">Email Us</h4>
-                <p className="text-muted-foreground text-sm">hello@trendlinux.com</p>
+                <p className="text-muted-foreground text-sm">trendkhan486@gmail.com</p>
               </div>
             </div>
             <div className="p-6 rounded-2xl glass flex items-start gap-4">
@@ -66,7 +66,7 @@ const Contact = () => {
               </div>
               <div>
                 <h4 className="font-semibold text-foreground mb-1">Call / WhatsApp</h4>
-                <p className="text-muted-foreground text-sm">+971 XX XXX XXXX</p>
+                <p className="text-muted-foreground text-sm">+971 056 921 7191</p>
               </div>
             </div>
             <div className="p-6 rounded-2xl glass flex items-start gap-4">
@@ -75,7 +75,7 @@ const Contact = () => {
               </div>
               <div>
                 <h4 className="font-semibold text-foreground mb-1">Location</h4>
-                <p className="text-muted-foreground text-sm">United Arab Emirates<br />Serving clients globally</p>
+                <p className="text-muted-foreground text-sm">7 Belly Yard, London, UK<br />Asas Tower, Al Taawun, Sharjah, UAE</p>
               </div>
             </div>
           </motion.div>
