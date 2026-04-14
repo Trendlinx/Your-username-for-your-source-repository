@@ -75,7 +75,7 @@ const Contact = () => {
               </div>
               <div>
                 <h4 className="font-semibold text-foreground mb-1">Location</h4>
-                <p className="text-muted-foreground text-sm">United Arab Emirates<br />Serving clients globally</p>
+                <p className="text-muted-foreground text-sm">7 Belly Yard, London, UK<br />Asas Tower, Al Taawun, Sharjah, UAE</p>
               </div>
             </div>
           </motion.div>
