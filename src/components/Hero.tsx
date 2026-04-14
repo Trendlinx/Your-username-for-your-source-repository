@@ -22,7 +22,7 @@ const Hero = () => {
         <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass text-sm text-muted-foreground mb-8">
             <Sparkles size={14} className="text-primary" />
-            UAE's Trusted Web Agency
+            UAE's Trusted Web Agency — Founded by Waqas Khan
           </div>
         </motion.div>
 
