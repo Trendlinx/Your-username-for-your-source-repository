@@ -2,6 +2,21 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 
+import imgRestaurant from "@/assets/portfolio-restaurant.jpg";
+import imgBeauty from "@/assets/portfolio-beauty.jpg";
+import imgHome from "@/assets/portfolio-homeservices.jpg";
+import imgRealestate from "@/assets/portfolio-realestate.jpg";
+import imgTaskflow from "@/assets/portfolio-taskflow.jpg";
+import imgMedical from "@/assets/portfolio-medical.jpg";
+import imgFitness from "@/assets/portfolio-fitness.jpg";
+import imgInvoice from "@/assets/portfolio-invoice.jpg";
+import imgInventory from "@/assets/portfolio-inventory.jpg";
+import imgLms from "@/assets/portfolio-lms.jpg";
+import imgChatbot from "@/assets/portfolio-chatbot.jpg";
+import imgLeadgen from "@/assets/portfolio-leadgen.jpg";
+import imgDocumind from "@/assets/portfolio-documind.jpg";
+import imgWhatsapp from "@/assets/portfolio-whatsapp.jpg";
+
 const categories = ["All", "Websites", "Web Apps", "Software", "AI & Chatbots"];
 
 const projects = [
@@ -9,85 +24,85 @@ const projects = [
     title: "Al Safina Restaurant",
     category: "Websites",
     desc: "A stunning website for a premium UAE restaurant — featuring online reservations, menu display, and Google Maps integration.",
-    color: "from-primary/20 to-primary/5",
+    image: imgRestaurant,
   },
   {
     title: "GlowUp Beauty Studio",
     category: "Websites",
     desc: "Modern booking-enabled website for a luxury beauty salon chain, driving 40% more appointments within the first month.",
-    color: "from-blue-500/20 to-blue-500/5",
+    image: imgBeauty,
   },
   {
     title: "QuickFix Home Services",
     category: "Websites",
     desc: "Lead-generation website for a home maintenance company with service area pages and instant quote requests.",
-    color: "from-emerald-500/20 to-emerald-500/5",
+    image: imgHome,
   },
   {
     title: "UrbanNest Real Estate",
     category: "Web Apps",
     desc: "Property listing platform with advanced search filters, virtual tour integration, and agent contact system.",
-    color: "from-amber-500/20 to-amber-500/5",
+    image: imgRealestate,
   },
   {
     title: "TaskFlow Pro",
     category: "Web Apps",
     desc: "Full-stack project management web app with real-time collaboration, Kanban boards, time tracking, and team analytics.",
-    color: "from-violet-500/20 to-violet-500/5",
+    image: imgTaskflow,
   },
   {
     title: "MedConnect Patient Portal",
     category: "Web Apps",
     desc: "HIPAA-ready patient portal with appointment scheduling, telehealth video calls, prescription management, and lab results.",
-    color: "from-rose-500/20 to-rose-500/5",
+    image: imgMedical,
   },
   {
     title: "FitPulse Fitness Tracker",
     category: "Web Apps",
     desc: "Progressive web app for fitness tracking with workout logging, nutrition plans, progress charts, and social challenges.",
-    color: "from-orange-500/20 to-orange-500/5",
+    image: imgFitness,
   },
   {
     title: "InvoiceGenius",
     category: "Software",
     desc: "Cloud-based invoicing & accounting software with automated billing, expense tracking, tax reports, and multi-currency support.",
-    color: "from-cyan-500/20 to-cyan-500/5",
+    image: imgInvoice,
   },
   {
     title: "StockSense Inventory",
     category: "Software",
     desc: "Smart inventory management system with barcode scanning, low-stock alerts, supplier management, and sales forecasting.",
-    color: "from-lime-500/20 to-lime-500/5",
+    image: imgInventory,
   },
   {
     title: "EduVault LMS",
     category: "Software",
     desc: "Learning management system with course builder, video hosting, quizzes, certificates, and student progress analytics.",
-    color: "from-indigo-500/20 to-indigo-500/5",
+    image: imgLms,
   },
   {
     title: "SupportBot AI",
     category: "AI & Chatbots",
     desc: "GPT-powered customer support chatbot that handles 80% of queries automatically, with seamless human handoff and multilingual support.",
-    color: "from-fuchsia-500/20 to-fuchsia-500/5",
+    image: imgChatbot,
   },
   {
     title: "LeadGen AI Agent",
     category: "AI & Chatbots",
     desc: "Intelligent sales agent that qualifies website visitors, books meetings, and syncs leads to your CRM — fully autonomous 24/7.",
-    color: "from-teal-500/20 to-teal-500/5",
+    image: imgLeadgen,
   },
   {
     title: "DocuMind AI Assistant",
     category: "AI & Chatbots",
     desc: "Custom AI assistant trained on your business documents — answers employee & customer questions instantly with source citations.",
-    color: "from-sky-500/20 to-sky-500/5",
+    image: imgDocumind,
   },
   {
     title: "WhatsApp Order Bot",
     category: "AI & Chatbots",
     desc: "Automated WhatsApp chatbot for restaurants and e-commerce — handles orders, payments, and delivery tracking via conversation.",
-    color: "from-green-500/20 to-green-500/5",
+    image: imgWhatsapp,
   },
 ];
 
@@ -131,9 +146,19 @@ const Portfolio = () => {
               transition={{ duration: 0.4, delay: i * 0.05 }}
               layout
             >
-              <div className={`h-40 bg-gradient-to-br ${p.color} flex items-center justify-center`}>
-                <div className="w-14 h-14 rounded-2xl bg-card/80 backdrop-blur flex items-center justify-center">
-                  <ExternalLink size={22} className="text-primary group-hover:scale-110 transition-transform" />
+              <div className="h-48 overflow-hidden relative">
+                <img
+                  src={p.image}
+                  alt={p.title}
+                  loading="lazy"
+                  width={800}
+                  height={512}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-card/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <div className="w-12 h-12 rounded-full bg-primary/20 backdrop-blur flex items-center justify-center">
+                    <ExternalLink size={20} className="text-primary" />
+                  </div>
                 </div>
               </div>
               <div className="p-5 bg-gradient-card">
