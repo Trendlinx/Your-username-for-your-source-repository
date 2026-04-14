@@ -66,7 +66,7 @@ const Contact = () => {
               </div>
               <div>
                 <h4 className="font-semibold text-foreground mb-1">Call / WhatsApp</h4>
-                <p className="text-muted-foreground text-sm">+971 XX XXX XXXX</p>
+                <p className="text-muted-foreground text-sm">+971 056 921 7191</p>
               </div>
             </div>
             <div className="p-6 rounded-2xl glass flex items-start gap-4">
