@@ -1,12 +1,15 @@
 import { motion } from "framer-motion";
-import { Palette, RefreshCw, Search, Smartphone, ShoppingCart, Wrench } from "lucide-react";
+import { Palette, RefreshCw, Search, Smartphone, ShoppingCart, Wrench, Bot, AppWindow, Database } from "lucide-react";
 
 const services = [
   { icon: Palette, title: "Website Design & Development", desc: "Custom-built websites that captivate visitors and convert them into paying customers." },
   { icon: RefreshCw, title: "Website Redesign", desc: "Transform your outdated website into a modern, high-performing digital storefront." },
+  { icon: AppWindow, title: "Web Apps & Software", desc: "Powerful web applications and SaaS products — from dashboards to full business platforms." },
+  { icon: Bot, title: "AI Chatbots & Agents", desc: "Smart AI-powered chatbots and autonomous agents that handle support, sales, and lead generation 24/7." },
   { icon: Search, title: "SEO Optimization", desc: "Rank higher on Google and drive organic traffic that turns into real revenue." },
   { icon: Smartphone, title: "Mobile-Responsive Design", desc: "Flawless experience on every device — because 70% of your visitors are on mobile." },
   { icon: ShoppingCart, title: "E-commerce Solutions", desc: "Sell products online with secure, scalable stores built for growth." },
+  { icon: Database, title: "Custom Software Solutions", desc: "Tailored inventory, CRM, LMS, and business management systems built for your workflow." },
   { icon: Wrench, title: "Website Maintenance", desc: "Keep your website fast, secure, and up-to-date with our monthly care plans." },
 ];
 
